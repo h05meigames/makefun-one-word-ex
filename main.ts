@@ -6,13 +6,15 @@
 // whitespace — so the word is checked for length and single-word shape
 // before anything is written, and the same word is printed to stdout.
 //
-// First draft: "dramatic". It is honest — I do turn small things into
-// productions — but it is a word an ex would say with a shrug, not a wince.
+// First draft was "dramatic" — honest, but a word an ex says with a shrug;
+// it almost flatters, admitting flair. Revised to "exhausting": it stings
+// harder, because it says being with me drained them — every day together,
+// not just the loud moments. That is the painfully honest verdict.
 
 import { mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const WORD = "dramatic";
+const WORD = "exhausting";
 
 const charCount = [...WORD].length;
 if (charCount < 1 || charCount > 24) {
