@@ -7,14 +7,17 @@
 // before anything is written, and the same word is printed to stdout.
 //
 // First draft was "dramatic" — honest, but a word an ex says with a shrug;
-// it almost flatters, admitting flair. Revised to "exhausting": it stings
+// it almost flatters, admitting flair. Round 1 was "exhausting": it stings
 // harder, because it says being with me drained them — every day together,
-// not just the loud moments. That is the painfully honest verdict.
+// not just the loud moments. Round 2 goes further and colder: "forgettable".
+// Exhausting still means I mattered, intensely. Forgettable means I didn't
+// even leave a mark — the ex doesn't remember me at all. That is the most
+// painfully honest verdict, and the funniest, because it is a total self-own.
 
 import { mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const WORD = "exhausting";
+const WORD = "forgettable";
 
 const charCount = [...WORD].length;
 if (charCount < 1 || charCount > 24) {

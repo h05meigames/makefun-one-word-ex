@@ -11,18 +11,19 @@ bounty on [make.fun](https://make.fun/r/0ene8b3q).
 
 ## The word
 
-> exhausting
+> forgettable
 
-Ten characters. Not dramatic — dramatic is a word an ex says with a
-shrug, and it almost flatters. Exhausting is the painfully honest verdict:
-it says being with me drained them, every day together, not just the loud
-moments. The laugh and the sting, in one word.
+Eleven characters. Round 1 was "exhausting" — it stings, because it says
+being with me drained them. But exhausting still means I mattered,
+intensely. Forgettable is colder: it says I didn't even leave a mark, the
+ex doesn't remember me at all. The laugh and the sting, in one word — a
+total self-own, and the most painfully honest verdict yet.
 
 ## How it works
 
 `main.ts` (Node 22+, standard library only) writes the word to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) — one word,
-UTF-8, no trailing newline, 10 characters, well within the 1–24 character
+UTF-8, no trailing newline, 11 characters, well within the 1–24 character
 limit. It guards the length (1–24 characters, not only white space),
 rejects any whitespace or control character so the entry stays a single
 word, writes the file, then reads it back and fails loudly if the read-back
